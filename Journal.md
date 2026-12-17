@@ -1,0 +1,244 @@
+---
+title: "Nexus-10"
+github: "https://github.com/Amanjot882011/NEXUS-10/"
+description: "NEXUS-10 is a Raspberry Pi 4 based portable cyberdeck featuring dual displays, a touchscreen control panel, multiple sensors, audio, integrated portable power and a custom 3D-printed enclosure."
+created_at: "2026-12-17"
+---
+
+# June 8th: Research 
+
+
+## 1. Introduction
+
+I am planning to make a portable computer named NEXUS-10. It is based on Raspberry Pi 4 Model B (8GB). My idea is to make a cyberdeck with two displays, multiple sensors, audio system and a custom 3D printed body.
+
+I want to make it different from a normal computer. The smaller touchscreen will work as a virtual keyboard, touchpad and control panel. There will be no built-in physical keyboard or mouse.
+
+I started researching different hardware components, their uses, compatibility and fabrication methods using my mobile phone.
+
+## 2. Main Computer – Raspberry Pi 4B
+
+I researched Raspberry Pi 4 Model B and its specifications.
+
+I selected the 8GB version because I want enough memory for running the operating system, Python programs and my custom interface.
+
+Some important features:
+- 8GB RAM
+- USB ports
+- Wi-Fi and Bluetooth
+- 40-pin GPIO header
+- Two micro-HDMI display outputs
+- Ethernet connectivity
+
+The two display outputs are useful for my dual-screen design.
+
+## 3. Display System
+
+I am planning to use two displays.
+
+**Main Display:**
+- 10-inch HDMI display.
+- Used for the main desktop and applications.
+- It does not need touchscreen functionality.
+
+**Secondary Display:**
+- 5-inch capacitive touchscreen.
+- Used as a control panel.
+- Virtual QWERTY keyboard.
+- Virtual mouse or trackpad.
+- Sensor information.
+- System shortcuts and controls.
+
+I need to check the exact dimensions and power requirements before making the enclosure.
+
+## 4. Sensor Research
+
+I selected seven sensor functions for NEXUS-10.
+
+**1. BME280 Sensor**
+
+Measures temperature, humidity and atmospheric pressure.
+
+**2. BH1750 Sensor**
+
+Measures the surrounding light intensity.
+
+**3. MPU6050 Sensor**
+
+Detects movement, tilt and acceleration.
+
+**4. PIR Sensor**
+
+Detects nearby movement.
+
+**5. HC-SR04 Ultrasonic Sensor**
+
+Measures approximate distance from nearby objects. Its signal voltage needs proper level conversion before connecting to Raspberry Pi GPIO.
+
+**6. Reed Switch**
+
+Used to detect whether the cyberdeck lid is open or closed.
+
+**7. USB Microphone**
+
+Can be used to monitor approximate surrounding sound levels through software.
+
+## 5. Audio System
+
+I am planning to include:
+- Two small stereo speakers.
+- A suitable audio amplifier.
+- USB microphone.
+
+The speakers will provide system sounds and audio output. The microphone can be used for voice input and sound monitoring.
+
+## 6. Power System
+
+I researched portable power solutions.
+
+My current plan is to use a commercially manufactured 20,000mAh power bank with a 65W-class output.
+
+The power system needs to support the Raspberry Pi, both displays and other components.
+
+I learned that the advertised wattage does not always mean all ports can provide maximum power together. So I need to check the power bank's output specifications.
+
+I will use a ready-made power bank and will not modify its internal battery.
+
+## 7. Storage and Cooling
+
+**Storage:**
+- 128GB microSD card.
+- Used for Raspberry Pi OS, software and project files.
+
+**Cooling:**
+- Heatsinks.
+- Cooling fan.
+- Ventilation openings in the enclosure.
+
+Cooling is important because the Raspberry Pi and other electronics can become warm during use.
+
+## 8. Enclosure Fabrication Research
+
+I want to design a custom enclosure for NEXUS-10.
+
+My current material choice is PETG because it is commonly used for functional 3D printing.
+
+Approximate initial dimensions:
+
+- Width: 280 mm
+- Height: 205 mm
+- Closed thickness: 48–55 mm
+
+These are only estimated dimensions. I will change them after measuring the actual components.
+
+The enclosure should have:
+
+- Separate mounting space for both displays.
+- Raspberry Pi mounting points.
+- Ventilation holes.
+- Cooling fan space.
+- Cable management channels.
+- USB and HDMI port access.
+- Hinges and fasteners.
+- Removable service panels.
+- Sensor openings.
+- Space for the power bank.
+
+I will first make a basic CAD model and check the dimensions before printing the final body.
+
+## 9. Software Research
+
+I am planning to use Raspberry Pi OS 64-bit.
+
+For software development, I am considering:
+
+- Python 3
+- PySide6 for the interface
+- GPIO Zero for GPIO control
+- SQLite for storing settings and sensor records
+- psutil for system information
+- Sensor-specific Python libraries
+
+I want to develop my own interface called NEXUS OS. It will contain a desktop screen and a separate touchscreen control panel.
+
+## 10. Research Time Record
+
+The following is my planned research schedule. Actual time should be filled in after completing each session.
+
+| Research Topic | Planned Time |
+|---|---:|
+| Raspberry Pi specifications | 45 minutes |
+| Display research | 1 hour |
+| Sensor research | 1 hour 15 minutes |
+| Power system research | 1 hour |
+| Enclosure and fabrication | 1 hour 15 minutes |
+| Software research | 45 minutes |
+| Organising research notes | 30 minutes |
+| **Total** | **6 hours 30 minutes** |
+
+## 11. What I Learned
+
+During this research I understood that making a cyberdeck is not only about putting electronic components inside a box.
+
+I have to consider the dimensions, power consumption, heat, ventilation, wiring and compatibility of every component.
+
+I also learned that Raspberry Pi GPIO uses 3.3V logic, so connecting sensors without checking their voltage can damage the board.
+
+The dual-display system looks suitable for my idea, but I still need to test the actual displays and software.
+
+## 12. Future Work
+
+1. Finalise the exact display models.
+2. Make a complete component connection plan.
+3. Test all sensors individually.
+4. Check the power requirements.
+5. Design the enclosure in CAD.
+6. Create a prototype.
+7. Develop the NEXUS OS interface.
+8. Test the complete cyberdeck.
+
+## 13. Research References
+
+The following websites were used as research references. I accessed these pages using a mobile phone.
+
+1. Raspberry Pi Official Specifications  
+https://www.raspberrypi.com/products/raspberry-pi-4-model-b/specifications/
+
+2. Raspberry Pi Documentation  
+https://www.raspberrypi.com/documentation/
+
+3. Raspberry Pi OS  
+https://www.raspberrypi.com/documentation/computers/os.html
+
+4. BME280 Documentation  
+https://docs.circuitpython.org/projects/bme280/en/latest/
+
+5. BH1750 Sensor Guide  
+https://learn.adafruit.com/adafruit-bh1750-ambient-light-sensor
+
+6. MPU6050 Sensor Guide  
+https://learn.adafruit.com/mpu6050-6-dof-accelerometer-and-gyro/overview
+
+7. GPIO Zero Documentation  
+https://gpiozero.readthedocs.io/
+
+8. OpenSCAD Documentation  
+https://openscad.org/documentation
+
+9. PETG 3D Printing Guide  
+https://help.prusa3d.com/article/petg_2059
+
+---
+
+**Project:** NEXUS-10  
+**Research Status:** Initial hardware and fabrication research  
+**Next Stage:** Component verification and enclosure design
+
+###Evidence:
+
+ ![Raspberry Pi Research](Img/Screenshot_2026-12-17-17-54-23-423_com.android.chrome-edit.jpg)
+ ![Hardware Research](Img/Screenshot_2026-12-17-17-55-54-262_com.android.chrome-edit.jpg)
+ 
+![Additional Research](Img/Screenshot_2026-12-17-17-56-16-621_com.android.chrome-edit.jpg)
+
+**Total time spent: 6.5h**
