@@ -267,4 +267,4 @@ One thing I realised today is that choosing components is not just about their p
 
 ![Browser research](Img/Screenshot_2026-12-18-16-28-47-951_com.android.chrome-edit.jpg)
 
-**Total time spent: 7hrs **
+**Total time spent: 7hrs**
