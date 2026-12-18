@@ -241,4 +241,30 @@ https://help.prusa3d.com/article/petg_2059
  
 ![Additional Research](Img/Screenshot_2026-12-17-17-56-16-621_com.android.chrome-edit.jpg)
 
-**Total time spent: 6.5h**
+**Total time spent: 6.5hrs
+# December 18th: Researching the Hardware
+
+Today I continued researching the hardware for my NEXUS-10 project. I was using my mobile phone for the research because I couldn't access my PC today.
+
+First, I checked the official Raspberry Pi 4 Model B specifications. I focused on its RAM, GPIO pins, USB ports and dual display support. I think the two HDMI outputs will be useful for my idea of having a main display and a smaller touchscreen.
+
+After that I researched the displays. I am planning to use a 10-inch HDMI display for the main screen and a 5-inch touchscreen for controls. The smaller screen will hopefully work as a virtual keyboard, trackpad and sensor dashboard.
+
+I also looked into the sensors I want to include. The BME280 can measure temperature, humidity and pressure, while the BH1750 measures light intensity. I also researched the MPU6050 for movement detection.
+
+Another thing I checked was the power system. I am considering a 20,000mAh power bank with a 65W-class output, but I still need to calculate the total power consumption of all the components.
+
+One thing I realised today is that choosing components is not just about their price. Their dimensions, voltage requirements and compatibility are also important. I need to verify these things before making the final CAD design.
+
+
+###Evidence:
+
+![Raspberry Pi research](Img/IMG_20261218_162746.jpg)
+
+![Hardware research](Img/IMG_20261218_162813.jpg)
+
+![Component research](Img/IMG_20261218_162828.jpg)
+
+![Browser research](Img/Screenshot_2026-12-18-16-28-47-951_com.android.chrome-edit.jpg)
+
+**Total time spent: 7hrs **
