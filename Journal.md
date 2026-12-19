@@ -268,3 +268,61 @@ One thing I realised today is that choosing components is not just about their p
 ![Browser research](Img/Screenshot_2026-12-18-16-28-47-951_com.android.chrome-edit.jpg)
 
 **Total time spent: 7hrs**
+
+
+
+
+# December 19: Sensor Research and GPIO Planning
+
+## Today's Work
+
+Today I continued working on my NEXUS-10 cyberdeck project. I did most of my work using my mobile phone because I don't own a PC. So I had to manage the research and documentation using mobile apps.
+
+First, I researched the sensors which I am planning to use in NEXUS-10. These include BME280, BH1750, MPU6050, PIR and HC-SR04. I looked into their main functions, communication methods and how they can be useful in my project.
+
+I also researched Raspberry Pi GPIO and I2C communication. One important thing I learned is that Raspberry Pi GPIO uses 3.3V logic and its pins are not 5V tolerant. This is something I need to be careful about while planning the electronics.
+
+After doing the research, I first wrote my research documents in the Notes app on my mobile. I organised the information into separate files so that it is easier to understand later. After checking the documents, I uploaded them to my NEXUS-10 GitHub repository inside the Research folder.
+
+I also started thinking about where the sensors could be placed inside the enclosure. The positions are still not final because I need to check the actual component dimensions before making the CAD design.
+
+## What I Learned
+
+- BME280 can measure temperature, humidity and pressure.
+- BH1750 measures surrounding light intensity.
+- MPU6050 contains an accelerometer and gyroscope.
+- PIR can help detect nearby movement.
+- HC-SR04 measures distance using ultrasonic waves.
+- Raspberry Pi GPIO uses 3.3V logic.
+- I2C uses SDA and SCL communication lines.
+
+## Current Progress
+
+The sensor research and initial GPIO research are documented. The sensor placement is still at the planning stage. No physical sensor testing has been done yet.
+
+## Next Step
+
+My next task is to work on the power distribution plan and understand how the Raspberry Pi, displays, sensors and other components will get their power safely.
+
+## Evidence:
+
+
+I saved some screenshots during today's research using my mobile phone. These images are from the research I did for the NEXUS-10 sensor and electronics planning.
+
+### Image 1 – Research notes
+![Research image 1](Img/IMG_20261219_153640.jpg)
+
+### Image 2 – Sensor research
+![Research image 2](Img/IMG_20261219_153659.jpg)
+
+### Image 3 – Hardware research
+![Research image 3](Img/IMG_20261219_153735.jpg)
+
+### Image 4 – Electronics research
+![Research image 4](Img/IMG_20261219_153721.jpg)
+
+### Image 5 – Additional research
+![Research image 5](Img/IMG_20261219_153755.jpg)
+
+
+**Total time spent: 8hrs**
