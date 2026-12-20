@@ -400,4 +400,18 @@ Finalized the planned sensor list:
 ## Evidence:
 
 
+![Ultrasonic Sensor](Img/ultrasound%20sensor.jpg)
+![Raspberry Pi 4](Img/rpi%204.jpg)
+![Power Bank](Img/power%20bank.jpg)
+![Raspberry Pi 3B](Img/rpi%203b%20.jpg)
+![PIR Sensor](Img/pir%20sensor.jpg)
+![BH1750](Img/bh1750.jpg)
+![BME280](Img/bme280.jpg)
+![MPU6050](Img/mpu6050.jpg)
+![3.5-inch Display](Img/3.5%20inch%20.jpg)
+![5-inch Display](Img/5%20inch.jpg)
+![64GB microSD](Img/64gb%20.jpg)
+
+
+
 **Total time spent: 6hrs**
