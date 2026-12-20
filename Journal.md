@@ -326,3 +326,78 @@ I saved some screenshots during today's research using my mobile phone. These im
 
 
 **Total time spent: 8hrs**
+
+
+# December 19 :  BOM and cost management 
+
+## Work Completed
+
+### 1. Raspberry Pi Selection
+- Compared Raspberry Pi 3 Model B and Raspberry Pi 4 Model B 8GB.
+- Finalized conditional selection based on Hack Club Fabricate funding.
+- Tier 2: Raspberry Pi 3B — ₹4,749.
+- Tier 1: Raspberry Pi 4B 8GB — ₹18,499.
+
+### 2. Display Configuration
+- Reviewed display options and pricing.
+- Established the 3.5-inch + 5-inch dual-display configuration.
+- Recorded the display purchase links and estimated prices.
+
+### 3. Storage and Power
+- Selected a 64GB SanDisk microSD card.
+- Included two Zebronics 10,000mAh power banks in the budget.
+- Recorded estimated costs and purchase links.
+
+### 4. Sensor Selection
+Finalized the planned sensor list:
+- BH1750 light sensor.
+- BME280 environmental sensor.
+- MPU6050 accelerometer and gyroscope.
+- SmartElex NS312 PIR motion sensor.
+- HC-SR04 ultrasonic sensor.
+
+### 5. Component Exclusions
+- Removed heatsink from the BOM.
+- Kept USB hub excluded.
+- No speaker or microphone.
+- Retained the self-designed enclosure approach.
+
+### 6. Budget Documentation
+- Organized component prices and purchase links.
+- Calculated the common hardware subtotal.
+- Added estimated PETG printing, shipping, wiring and miscellaneous expenses.
+- Prepared the project budget for both Fabricate funding tiers.
+- Documented the estimated project totals.
+
+## Budget Overview
+
+| Configuration | Estimated Total |
+|---|---:|
+| Tier 2 — Raspberry Pi 3B | ₹16,393–18,393 |
+| Tier 1 — Raspberry Pi 4B 8GB | ₹30,143–32,143 |
+
+## Current Project Status
+
+- Hardware selection: Updated
+- Component pricing: Documented
+- Purchase links: Organized
+- Budget estimation: Completed
+- CAD enclosure: Pending
+- Hardware procurement: Pending
+- Assembly and integration: Pending
+
+## Next Steps
+
+1. Continue enclosure CAD development.
+2. Finalize component dimensions and internal arrangement.
+3. Verify display and sensor compatibility.
+4. Confirm Fabricate funding tier.
+5. Prepare for hardware procurement.
+
+**Today's Outcome:** Completed the hardware budget planning and organized the NEXUS-10 component procurement documentation.
+
+
+## Evidence:
+
+
+**Total time spent: 6hrs**
