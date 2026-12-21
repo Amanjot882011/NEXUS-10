@@ -415,3 +415,56 @@ Finalized the planned sensor list:
 
 
 **Total time spent: 6hrs**
+
+
+# December 21 :  Wiring Diagram and CAD
+
+
+
+Today I continued working on the CAD design of my NEXUS-10 project using FreeCAD.
+
+I worked on the main enclosure body and started creating the outline for the side walls. The main base is designed with rounded corners, and I created another sketch on its top face using two rectangles to make the wall outline.
+
+I also added dimensional constraints to maintain a 2.5 mm gap between the rectangles. The horizontal dimensions were set correctly, but I faced a problem with the vertical constraints (19 and 20). They were showing around 2.64 mm instead of 2.5 mm.
+
+I tried editing the values through the Expression Editor, but decided not to risk disturbing the sketch further. I'll continue fixing these constraints tomorrow.
+
+**Today's progress:**
+- Continued the NEXUS-10 enclosure CAD design.
+- Created the wall outline sketch.
+- Added dimensional constraints.
+- Worked on correcting the wall thickness.
+- Identified an issue with two vertical constraints.
+
+**Plan for tomorrow:**
+
+I will first fix the remaining sketch constraints and then continue making the enclosure walls. After that, I'll work on the remaining project tasks and prepare everything for the Hack Club Fabricate submission.
+
+The CAD design is still in progress, but today's work helped me move forward with the enclosure structure.
+
+
+## Evidence:
+
+![Wiring Diagram 1](Img/Wiring%20diagram/Screenshot%202026-12-21%20112456.png)
+![Wiring Diagram 2](Img/Wiring%20diagram/Screenshot%202026-12-21%20113011.png)
+![Wiring Diagram 3](Img/Wiring%20diagram/Screenshot%202026-12-21%20113512.png)
+![Wiring Diagram 4](Img/Wiring%20diagram/Screenshot%202026-12-21%20114217.png)
+![Wiring Diagram 5](Img/Wiring%20diagram/Screenshot%202026-12-21%20122123.png)
+![Wiring Diagram 6](Img/Wiring%20diagram/Screenshot%202026-12-21%20122237.png)
+![Wiring Diagram 7](Img/Wiring%20diagram/Screenshot%202026-12-21%20124452.png)
+![Wiring Diagram 8](Img/Wiring%20diagram/Screenshot%202026-12-21%20125717.png)
+![Wiring Diagram 9](Img/Wiring%20diagram/Screenshot%202026-12-21%20134101.png)
+
+![CAD Model 1](Img/CAD/Screenshot%202026-12-21%20144504.png)
+![CAD Model 2](Img/CAD/Screenshot%202026-12-21%20153614.png)
+![CAD Model 3](Img/CAD/Screenshot%202026-12-21%20153854.png)
+![CAD Model 4](Img/CAD/Screenshot%202026-12-21%20155223.png)
+![CAD Model 5](Img/CAD/Screenshot%202026-12-21%20160929.png)
+![CAD Model 6](Img/CAD/Screenshot%202026-12-21%20161105.png)
+![CAD Model 7](Img/CAD/Screenshot%202026-12-21%20163214.png)
+![CAD Model 8](Img/CAD/Screenshot%202026-12-21%20163347.png)
+![CAD Model 9](Img/CAD/Screenshot%202026-12-21%20163749.png)
+
+
+
+**Total time spent: 6hrs**
