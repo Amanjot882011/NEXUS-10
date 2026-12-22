@@ -1,6 +1,5 @@
 Component / Expense,Qty.,Unit Price,Total,Vendor / Status,Purchase URL
 Raspberry Pi 3B (Tier 2),1,₹4749,₹4749,Robu.in,https://robu.in/product/raspberry-pi-3-model-b-bcm2837b0-soc-iot-poe-enabled/
-Raspberry Pi 4B 8GB (Tier 1),1,₹18499,₹18499,Robu.in,https://robu.in/product/raspberry-pi-4-model-b-with-8-gb-ram/
 3.5-inch Display,1,₹1906,₹1906,Amazon,https://www.amazon.in/XCLUMA-Raspberry-Display-Touch-Screen/dp/B0FVM1DQDN/ref=sr_1_6?crid=1O36SQHHLD4NZ&dib=eyJ2IjoiMSJ9.qPVdhnd9HauYw4KDt5cQlVWMTxZ3TpmVEqLih77PrT2ERbi_YYPnetu-ejaMW4k3uA9sRxguBzJNQzWIFMyNqvvuheI_MfQxAxqkGGtbdN_mX8jhGhCxXH4F66R3zcv4CclPzTe6ctMtc8x9LBTdTB7K4MooSMVICdnWPQhPN0RRt7UJYDszXDSFk_QgpytVFpuQP7IF2FUPe2Kin4sJFzgW0gGIILPxtl1V1XIxT3g.3EOIFyv58c7HR5nvvMe51q7VJz0VEh4ZrA_MG98xCNQ&dib_tag=se&keywords=3.5inch+display+for+rpi&qid=1797950231&sprefix=3.5inch+display+for+rpi%2Caps%2C526&sr=8-6
 5-inch HDMI Touchscreen,1,₹4059,₹4059,Robocraze,https://robocraze.com/products/waveshare-5-inch-hdmi-resistive-touchscreen?_pos=5&_sid=3d4df8f49&_ss=r
 SanDisk 128GB microSD,1,₹2809,₹2809,Robocraze,https://robocraze.com/products/sandisk-128-gb-microsdxc-memory-card?_pos=3&_sid=550038339&_ss=r
@@ -14,5 +13,4 @@ PETG 3D Printing and Finishing,—,—,₹2500,Estimated,
 "Shipping, Wires, Connectors and Minor Charges",—,—,₹1500–2500,Estimated,
 CAD Design,—,—,₹0,Self-designed,
 TOTAL — TIER 2 (Pi 3B),,,₹20441,,
-TOTAL — TIER 1 (Pi 4B 8GB),,,₹34191,,
 "Note: Only one Raspberry Pi will be purchased, depending on the Hack Club Fabricate funding tier. All prices are estimates and subject to change.",,,,,
