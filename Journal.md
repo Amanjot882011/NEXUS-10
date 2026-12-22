@@ -1,7 +1,7 @@
 ---
 title: "Nexus-10"
 github: "https://github.com/Amanjot882011/NEXUS-10/"
-description: "NEXUS-10 is a Raspberry Pi 4 based portable cyberdeck featuring dual displays, a touchscreen control panel, multiple sensors, audio, integrated portable power and a custom 3D-printed enclosure."
+description: "NEXUS-10 is a Raspberry Pi 3b based portable cyberdeck featuring dual displays, a touchscreen control panel, multiple sensors, audio, integrated portable power and a custom 3D-printed enclosure."
 created_at: "2026-12-17"
 ---
 
@@ -468,3 +468,26 @@ The CAD design is still in progress, but today's work helped me move forward wit
 
 
 **Total time spent: 6hrs**
+
+# June 22th: Completed CAD, And Readme.md and also the Firmware
+
+
+Today was a really productive day for my NEXUS-10 project. I spent around 7 hrs working on the remaining parts and finally completed the main design and documentation work.
+
+First, I completed the CAD design in FreeCAD, including the bottom case, seperate top cover, Raspberry Pi mounting platform, display placeholders and sensor mounting plate. I also arranged the components and saved the CAD files seperately for the case and electronics.
+
+After that, I completed the README with the project details, hardware components, CAD information, firmware and other important sections. I also finished the basic Python firmware, including the sensor monitoring dashboard and setup script.
+
+Overall, most of the design and software work is now completed. The next stage will be getting the components, assembling everything and testing the actual hardware. It feels great to finally reach this stage after all the planning and designing!
+
+
+## Evidence:
+
+![CAD Screenshot 1](Hardware/CAD/Screenshot%202026-12-22%20192616.png)
+![CAD Screenshot 2](Hardware/CAD/Screenshot%202026-12-22%20192627.png)
+![CAD Screenshot 3](Hardware/CAD/Screenshot%202026-12-22%20192638.png)
+![CAD Screenshot 4](Hardware/CAD/Screenshot%202026-12-22%20192650.png)
+![CAD Screenshot 5](Hardware/CAD/Screenshot%202026-12-22%20192705.png)
+
+**Total time spent: 7hrs**
+
