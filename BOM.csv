@@ -1,18 +1,18 @@
 Component / Expense,Qty.,Unit Price,Total,Vendor / Status,Purchase URL
-Raspberry Pi 3B (Tier 2),1,₹4749,₹4749,Robu.in,https://robu.in
-Raspberry Pi 4B 8GB (Tier 1),1,₹18499,₹18499,Robu.in,https://robu.in
-3.5-inch Display,1,₹1362,₹1362,Amazon,https://amazon.in
-5-inch HDMI Touchscreen,1,₹4059,₹4059,Robocraze,https://robocraze.com
-SanDisk 64GB microSD,1,₹1386,₹1386,Robocraze,https://robocraze.com
-Zebronics 10000mAh Power Bank,2,₹699,₹1398,Amazon,https://amazon.in
-BH1750 Light Sensor,1,₹106,₹106,Robocraze,https://robocraze.com
-BME280 Environmental Sensor,1,₹484,₹484,Robocraze,https://robocraze.com
-MPU6050 Accelerometer and Gyroscope,1,₹141,₹141,Robocraze,https://robocraze.com
-NS312 PIR Motion Sensor,1,₹135,₹135,Robocraze,https://robocraze.com
-HC-SR04 Ultrasonic Sensor,1,₹73,₹73,Robocraze,https://robocraze.com
+Raspberry Pi 3B (Tier 2),1,₹4749,₹4749,Robu.in,https://robu.in/product/raspberry-pi-3-model-b-bcm2837b0-soc-iot-poe-enabled/
+Raspberry Pi 4B 8GB (Tier 1),1,₹18499,₹18499,Robu.in,https://robu.in/product/raspberry-pi-4-model-b-with-8-gb-ram/
+3.5-inch Display,1,₹1906,₹1906,Amazon,https://www.amazon.in/XCLUMA-Raspberry-Display-Touch-Screen/dp/B0FVM1DQDN/ref=sr_1_6?crid=1O36SQHHLD4NZ&dib=eyJ2IjoiMSJ9.qPVdhnd9HauYw4KDt5cQlVWMTxZ3TpmVEqLih77PrT2ERbi_YYPnetu-ejaMW4k3uA9sRxguBzJNQzWIFMyNqvvuheI_MfQxAxqkGGtbdN_mX8jhGhCxXH4F66R3zcv4CclPzTe6ctMtc8x9LBTdTB7K4MooSMVICdnWPQhPN0RRt7UJYDszXDSFk_QgpytVFpuQP7IF2FUPe2Kin4sJFzgW0gGIILPxtl1V1XIxT3g.3EOIFyv58c7HR5nvvMe51q7VJz0VEh4ZrA_MG98xCNQ&dib_tag=se&keywords=3.5inch+display+for+rpi&qid=1797950231&sprefix=3.5inch+display+for+rpi%2Caps%2C526&sr=8-6
+5-inch HDMI Touchscreen,1,₹4059,₹4059,Robocraze,https://robocraze.com/products/waveshare-5-inch-hdmi-resistive-touchscreen?_pos=5&_sid=3d4df8f49&_ss=r
+SanDisk 128GB microSD,1,₹2809,₹2809,Robocraze,https://robocraze.com/products/sandisk-128-gb-microsdxc-memory-card?_pos=3&_sid=550038339&_ss=r
+Zebronics 10000mAh Power Bank,2,₹699,₹1398,Amazon,https://www.amazon.in/ZEBRONICS-MB10000S15-Protections-Percentage-Indicator/dp/B0D22ZZM34/ref=sr_1_3?crid=LLJ6GV5B0EWI&dib=eyJ2IjoiMSJ9.z2BGnd2bDaTyNUplWoJYnHqdLX0pghkfnEQUkdPM4aoWkKYIKU_qjF_U89oD7AglRAD_dr4aMWkzB09_75BW79A796vipDE9rj4b1k0yjcOycCApkqdMCvf_Z8cmx8RlWjC5qGgXO-KUbxiPPEeQyU1uZYbHx6GzzCJZBzS24xsjRb8ayThyng_88ERpDN16F3JE7Tr3D8IuXmIR2wDq_QpeAm5qpXKeCJ1PakvbRLg.nzt-pyXdRw0s7rWIwnRzqAQkOThIqbz9P5iPrROu7Kc&dib_tag=se&keywords=10000+mah+powerbank&qid=1797950500&sprefix=100%2Caps%2C331&sr=8-3
+BH1750 Light Sensor,1,₹110,₹110,Robocraze,https://robocraze.com/products/gy-302-bh1750-light-intensity-module?_pos=1&_sid=ada0df914&_ss=r
+BME280 Environmental Sensor,1,₹39,₹39,Robocraze,https://robocraze.com/products/bmp280-sensor-module?_pos=1&_sid=1a2c98d53&_ss=r
+MPU6050 Accelerometer and Gyroscope,1,₹154,₹154,Robocraze,https://robocraze.com/products/mpu-6050-triple-axis-accelerometer-gyroscope-module?_pos=1&_sid=1882917c7&_ss=r
+NS312 PIR Motion Sensor,1,₹139,₹139,Robocraze,https://robocraze.com/products/smartelex-ns312-pir-motion-sensor?_pos=1&_sid=b8778b360&_ss=r
+HC-SR04 Ultrasonic Sensor,1,₹78,₹78,Robocraze,https://robocraze.com/products/hc-sr-04-ultrasonic-sensor?_pos=1&_sid=ac4f5513f&_ss=r
 PETG 3D Printing and Finishing,—,—,₹2500,Estimated,
 "Shipping, Wires, Connectors and Minor Charges",—,—,₹1500–2500,Estimated,
 CAD Design,—,—,₹0,Self-designed,
-TOTAL — TIER 2 (Pi 3B),,,₹16393–18393,,
-TOTAL — TIER 1 (Pi 4B 8GB),,,₹30143–32143,,
+TOTAL — TIER 2 (Pi 3B),,,₹19,441 – ₹20,441,,
+TOTAL — TIER 1 (Pi 4B 8GB),,,₹33,191 – ₹34,191,,
 "Note: Only one Raspberry Pi will be purchased, depending on the Hack Club Fabricate funding tier. All prices are estimates and subject to change.",,,,,
