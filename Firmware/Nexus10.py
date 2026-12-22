@@ -1,220 +1,230 @@
 
 import time
-import json
+import tkinter as tk
+from tkinter import ttk
 
-class NexusSensors:
-    def __init__(self):
-        self.i2c = None
-        self.bh1750 = None
-        self.bme280 = None
-        self.mpu6050 = None
-        self.pir = None
-        self.ultrasonic = None
+import board
+import adafruit_bh1750
+import adafruit_bme280.basic as adafruit_bme280
+import adafruit_mpu6050
+from gpiozero import MotionSensor, DistanceSensor
 
-        self.status = {
-            "BH1750": "Not connected",
-            "BME280": "Not connected",
-            "MPU6050": "Not connected",
-            "PIR": "Not connected",
-            "HC-SR04": "Not connected"
-        }
 
-        self.errors = {}
+I2C = board.I2C()
 
-        self.setup_i2c_sensors()
-        self.setup_gpio_sensors()
+light_sensor = adafruit_bh1750.BH1750(I2C, address=0x23)
 
-    def setup_i2c_sensors(self):
-        try:
-            import board
-            self.i2c = board.I2C()
-        except Exception as error:
-            self.errors["I2C"] = str(error)
-            return
+environment_sensor = adafruit_bme280.Adafruit_BME280_I2C(
+    I2C,
+    address=0x76
+)
 
-        try:
-            import adafruit_bh1750
-            self.bh1750 = adafruit_bh1750.BH1750(
-                self.i2c,
-                address=0x23
-            )
-            self.status["BH1750"] = "Connected"
-        except Exception as error:
-            self.errors["BH1750"] = str(error)
+motion_sensor = adafruit_mpu6050.MPU6050(
+    I2C,
+    address=0x68
+)
 
-        try:
-            import adafruit_bme280.basic as adafruit_bme280
-            self.bme280 = adafruit_bme280.Adafruit_BME280_I2C(
-                self.i2c,
-                address=0x76
-            )
-            self.status["BME280"] = "Connected"
-        except Exception as error:
-            self.errors["BME280"] = str(error)
+pir_sensor = MotionSensor(17)
 
-        try:
-            import adafruit_mpu6050
-            self.mpu6050 = adafruit_mpu6050.MPU6050(
-                self.i2c,
-                address=0x68
-            )
-            self.status["MPU6050"] = "Connected"
-        except Exception as error:
-            self.errors["MPU6050"] = str(error)
+distance_sensor = DistanceSensor(
+    echo=24,
+    trigger=23,
+    max_distance=4
+)
 
-    def setup_gpio_sensors(self):
-        try:
-            from gpiozero import MotionSensor
-            self.pir = MotionSensor(17)
-            self.status["PIR"] = "Connected"
-        except Exception as error:
-            self.errors["PIR"] = str(error)
 
-        try:
-            from gpiozero import DistanceSensor
-            self.ultrasonic = DistanceSensor(
-                echo=24,
-                trigger=23,
-                max_distance=4,
-                queue_len=1
-            )
-            self.status["HC-SR04"] = "Connected"
-        except Exception as error:
-            self.errors["HC-SR04"] = str(error)
+print("NEXUS-10 SENSOR DETECTION")
+print("BH1750: Detected at 0x23")
+print("BME280: Detected at 0x76")
+print("MPU6050: Detected at 0x68")
+print("PIR: GPIO 17")
+print("HC-SR04: Trigger GPIO 23, Echo GPIO 24")
 
-    def read_bh1750(self):
-        if self.bh1750 is None:
-            return None
 
-        try:
-            return round(self.bh1750.lux, 2)
-        except Exception as error:
-            self.errors["BH1750"] = str(error)
-            return None
+class NexusMonitor:
 
-    def read_bme280(self):
-        if self.bme280 is None:
-            return {
-                "temperature": None,
-                "humidity": None,
-                "pressure": None
-            }
+    def __init__(self, root):
+        self.root = root
 
-        try:
-            return {
-                "temperature": round(self.bme280.temperature, 2),
-                "humidity": round(self.bme280.relative_humidity, 2),
-                "pressure": round(self.bme280.pressure, 2)
-            }
-        except Exception as error:
-            self.errors["BME280"] = str(error)
-            return {
-                "temperature": None,
-                "humidity": None,
-                "pressure": None
-            }
+        self.root.title("NEXUS-10")
+        self.root.geometry("800x480")
+        self.root.resizable(False, False)
+        self.root.configure(bg="#101722")
 
-    def read_mpu6050(self):
-        if self.mpu6050 is None:
-            return {
-                "acceleration": None,
-                "gyro": None,
-                "temperature": None
-            }
+        self.create_interface()
+        self.update_sensors()
 
-        try:
-            acceleration = self.mpu6050.acceleration
-            gyro = self.mpu6050.gyro
+    def create_interface(self):
 
-            return {
-                "acceleration": {
-                    "x": round(acceleration[0], 3),
-                    "y": round(acceleration[1], 3),
-                    "z": round(acceleration[2], 3)
-                },
-                "gyro": {
-                    "x": round(gyro[0], 3),
-                    "y": round(gyro[1], 3),
-                    "z": round(gyro[2], 3)
-                },
-                "temperature": round(self.mpu6050.temperature, 2)
-            }
-        except Exception as error:
-            self.errors["MPU6050"] = str(error)
-            return {
-                "acceleration": None,
-                "gyro": None,
-                "temperature": None
-            }
+        header = tk.Frame(
+            self.root,
+            bg="#172638",
+            height=60
+        )
 
-    def read_pir(self):
-        if self.pir is None:
-            return None
+        header.pack(fill="x")
+        header.pack_propagate(False)
 
-        try:
-            return bool(self.pir.motion_detected)
-        except Exception as error:
-            self.errors["PIR"] = str(error)
-            return None
+        tk.Label(
+            header,
+            text="NEXUS-10",
+            bg="#172638",
+            fg="white",
+            font=("Arial", 20, "bold")
+        ).pack(side="left", padx=20, pady=10)
 
-    def read_ultrasonic(self):
-        if self.ultrasonic is None:
-            return None
+        self.clock = tk.Label(
+            header,
+            text="",
+            bg="#172638",
+            fg="#9db1c8",
+            font=("Arial", 10)
+        )
 
-        try:
-            distance_cm = self.ultrasonic.distance * 100
-            return round(distance_cm, 2)
-        except Exception as error:
-            self.errors["HC-SR04"] = str(error)
-            return None
+        self.clock.pack(side="right", padx=20)
 
-    def read_all(self):
-        self.errors = {}
+        main = tk.Frame(
+            self.root,
+            bg="#101722"
+        )
 
-        return {
-            "timestamp": time.strftime("%Y-%m-%d %H:%M:%S"),
-            "light_lux": self.read_bh1750(),
-            "environment": self.read_bme280(),
-            "motion_data": self.read_mpu6050(),
-            "pir_motion": self.read_pir(),
-            "distance_cm": self.read_ultrasonic(),
-            "sensor_status": self.status.copy(),
-            "errors": self.errors.copy()
-        }
+        main.pack(
+            fill="both",
+            expand=True,
+            padx=12,
+            pady=10
+        )
 
-    def close(self):
-        devices = [
-            self.pir,
-            self.ultrasonic
+        self.values = {}
+
+        sensors = [
+            ("Temperature", "temperature", "°C"),
+            ("Humidity", "humidity", "%"),
+            ("Pressure", "pressure", "hPa"),
+            ("Light Intensity", "light", "lux"),
+            ("PIR Motion", "pir", ""),
+            ("Distance", "distance", "cm"),
+            ("Acceleration", "acceleration", "m/s²"),
+            ("Gyroscope", "gyro", "rad/s")
         ]
 
-        for device in devices:
-            if device is not None:
-                try:
-                    device.close()
-                except Exception:
-                    pass
+        for index, (title, key, unit) in enumerate(sensors):
 
-        if self.i2c is not None:
-            try:
-                self.i2c.deinit()
-            except Exception:
-                pass
+            row = index // 2
+            column = index % 2
+
+            card = tk.Frame(
+                main,
+                bg="#1b2b3d",
+                padx=12,
+                pady=8
+            )
+
+            card.grid(
+                row=row,
+                column=column,
+                sticky="nsew",
+                padx=5,
+                pady=5
+            )
+
+            tk.Label(
+                card,
+                text=title,
+                bg="#1b2b3d",
+                fg="#a9bbce",
+                font=("Arial", 10)
+            ).pack(anchor="w")
+
+            value = tk.Label(
+                card,
+                text="--",
+                bg="#1b2b3d",
+                fg="#72d5f5",
+                font=("Arial", 15, "bold")
+            )
+
+            value.pack(anchor="w", pady=5)
+
+            self.values[key] = value
+
+            if unit:
+                tk.Label(
+                    card,
+                    text=unit,
+                    bg="#1b2b3d",
+                    fg="#8195aa",
+                    font=("Arial", 8)
+                ).pack(anchor="w")
+
+        for column in range(2):
+            main.grid_columnconfigure(column, weight=1)
+
+        for row in range(4):
+            main.grid_rowconfigure(row, weight=1)
+
+    def update_sensors(self):
+
+        self.values["temperature"].config(
+            text=f"{environment_sensor.temperature:.1f}"
+        )
+
+        self.values["humidity"].config(
+            text=f"{environment_sensor.relative_humidity:.1f}"
+        )
+
+        self.values["pressure"].config(
+            text=f"{environment_sensor.pressure:.1f}"
+        )
+
+        self.values["light"].config(
+            text=f"{light_sensor.lux:.1f}"
+        )
+
+        self.values["pir"].config(
+            text="Motion Detected"
+            if pir_sensor.motion_detected
+            else "No Motion"
+        )
+
+        self.values["distance"].config(
+            text=f"{distance_sensor.distance * 100:.1f}"
+        )
+
+        acceleration = motion_sensor.acceleration
+        gyro = motion_sensor.gyro
+
+        self.values["acceleration"].config(
+            text=(
+                f"{acceleration[0]:.2f}, "
+                f"{acceleration[1]:.2f}, "
+                f"{acceleration[2]:.2f}"
+            )
+        )
+
+        self.values["gyro"].config(
+            text=(
+                f"{gyro[0]:.2f}, "
+                f"{gyro[1]:.2f}, "
+                f"{gyro[2]:.2f}"
+            )
+        )
+
+        self.clock.config(
+            text=time.strftime("%d %b %Y  %H:%M:%S")
+        )
+
+        self.root.after(1000, self.update_sensors)
 
 
-if __name__ == "__main__":
-    sensors = NexusSensors()
+root = tk.Tk()
 
-    try:
-        while True:
-            data = sensors.read_all()
-            print(json.dumps(data, indent=4))
-            print("-" * 50)
-            time.sleep(2)
+app = NexusMonitor(root)
 
-    except KeyboardInterrupt:
-        print("NEXUS-10 sensor system stopped.")
+try:
+    root.mainloop()
 
-    finally:
-        sensors.close()
-        
+finally:
+    pir_sensor.close()
+    distance_sensor.close()
+    I2C.deinit()
